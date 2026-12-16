@@ -247,3 +247,7 @@ PCOS-Detection-and-Suggestion-System/
 ## Disclaimer
 
 This project is intended for academic and research purposes only. Predictions and suggestions produced by the system should not be interpreted as medical diagnosis, treatment, or professional medical advice.
+
+## License
+
+The code in this repository is released under the [MIT License](LICENSE). The dataset and the pretrained models used by the notebook keep their own licenses.
